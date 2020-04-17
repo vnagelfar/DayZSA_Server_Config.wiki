@@ -65,8 +65,8 @@ Text
 
 Dies ist die eigentliche Meldung. Diese wird angezeigt sobald alle Bedingungen der Message erfüllt sind. Sollte nicht mehr als 160 Zeichen haben. Technisch geht mehr, hängt aber sonst im UI. Lieber dann mehrere Messages verwenden, die mit einem Delay erscheinen (oder so)
 
-DayZ:SA – messages.xml – Mögliche Variablen in der Eigenschaft Text
-#name
+### DayZ:SA – messages.xml – Mögliche Variablen in der Eigenschaft Text
+#name<br>
 Dies ist der Servername aus der serverDZ.cfg
 #port
 Dies ist der Server Port. Ich weiß nicht wofür das genau verwendet werden sollte.
